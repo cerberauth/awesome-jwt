@@ -95,6 +95,7 @@ A curated list of awesome libraries and resources about JSON Web Token (JWT), a 
 - [jwt_tool](https://github.com/ticarpi/jwt_tool) - A toolkit for validating, forging, scanning and tampering JWTs.
 - [jwt-hack](https://github.com/hahwul/jwt-hack) - A tool for hacking and testing JWT tokens, supporting various attack vectors and token analysis.
 - [JWTop](https://github.com/cerberauth/jwtop) - A toolkit for developers to decode, verify, generate, sign, crack, and exploit JWTs.
+- [money-jwt-crypto-mcp](https://github.com/mheci/money-jwt-crypto-mcp) - Zero-dependency MCP server and edge inspector for claim validation, weak-secret and misconfiguration linting, and HS/RS/PS/ES signature verification.
 
 ## JWT Alternatives
 
