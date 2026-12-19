@@ -80,6 +80,7 @@ A curated list of awesome libraries and resources about JSON Web Token (JWT), a 
 - [Security Event Token (SET)](https://datatracker.ietf.org/doc/html/rfc8417) - This specification profiles the use of JWT for the purpose of issuing Security Event Tokens (SETs).
 - [JSON Web Token Best Current Practices](https://datatracker.ietf.org/doc/html/rfc8725) - Security considerations and recommendations for implementing and using JWTs.
 - [JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants](https://datatracker.ietf.org/doc/html/rfc7523) - Specifies how to use tokens for OAuth 2.0 client authentication and authorization grants.
+- [ML-DSA for JSON Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption (COSE)](https://datatracker.ietf.org/doc/html/rfc9964) - Defines how to use the post-quantum ML-DSA digital signature algorithm with JOSE and COSE.
 - [Fully-Specified Algorithms for JSON Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption (COSE)](https://datatracker.ietf.org/doc/html/rfc9864) - Defines fully-specified cryptographic algorithm identifiers and deprecates polymorphic ones.
 
 ### Draft Specifications
