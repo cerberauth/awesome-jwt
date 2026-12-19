@@ -79,6 +79,7 @@ A curated list of awesome libraries and resources about JSON Web Token (JWT), a 
 - [JSON Web Algorithms (JWA)](https://datatracker.ietf.org/doc/html/rfc7518) - Specifications for the cryptographic algorithms and identifiers used by JWS, JWE and JWK.
 - [Security Event Token (SET)](https://datatracker.ietf.org/doc/html/rfc8417) - This specification profiles the use of JWT for the purpose of issuing Security Event Tokens (SETs).
 - [JSON Web Token Best Current Practices](https://datatracker.ietf.org/doc/html/rfc8725) - Security considerations and recommendations for implementing and using JWTs.
+- [JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)](https://openid.net/specs/oauth-v2-jarm.html) - Token-based mode to encode OAuth 2.0 authorization response parameters.
 
 ### Draft Specifications
 
