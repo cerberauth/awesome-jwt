@@ -113,4 +113,4 @@ A curated list of awesome libraries and resources about JSON Web Token (JWT), a 
 
 ## Contributing
 
-Your contributions are always welcome! Please take a look at the [contribution guidelines](https://github.com/cerberauth/awesome-jwt/blob/master/CONTRIBUTING.md) first.
+Your contributions are always welcome! Please take a look at the [contribution guidelines](https://github.com/cerberauth/awesome-jwt/blob/main/CONTRIBUTING.md) first.
