@@ -83,6 +83,7 @@ A curated list of awesome libraries and resources about JSON Web Token (JWT), a 
 - [JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants](https://datatracker.ietf.org/doc/html/rfc7523) - Specifies how to use tokens for OAuth 2.0 client authentication and authorization grants.
 - [ML-DSA for JSON Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption (COSE)](https://datatracker.ietf.org/doc/html/rfc9964) - Defines how to use the post-quantum ML-DSA digital signature algorithm with JOSE and COSE.
 - [Fully-Specified Algorithms for JSON Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption (COSE)](https://datatracker.ietf.org/doc/html/rfc9864) - Defines fully-specified cryptographic algorithm identifiers and deprecates polymorphic ones.
+- [Token Status List (TSL)](https://datatracker.ietf.org/doc/html/rfc10100) - Defines a mechanism to convey the status, such as revocation or suspension, of tokens secured by JOSE or COSE.
 
 ### Draft Specifications
 
